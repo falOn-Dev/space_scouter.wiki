@@ -17,6 +17,6 @@ If you choose to download the source code and build it yourself, or clone the re
 
 I would recommend using a python virtual environment to edit and build the code, the easiest way to do this is using an IDE like PyCharm community edition. When cloning this project, simply use PyCharm's built in tools to generate a virtual environment, then run `pip install -r requirements.txt` to install the needed packages.
 
-After setting up your IDE and environment, you can simply run main.py to use the code. However if you would like to build it to an executable you will need to run `pip install pyinstaller` to install the tool necessary to do so. As this project using CustomTKinter I would recommend you look at the documentation on their GitHub on how to package a project as an executable. As well as using [Auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/) to automatically generate the necessary command. Remembering to add the cfg, rankings, and scores directories with `--add-data`
+After setting up your IDE and environment, you can simply run main.py to use the code. However if you would like to build it to an executable you will need to run `pip install pyinstaller` to install the tool necessary to do so. As this project uses CustomTKinter I would recommend you look at the documentation on their GitHub on how to package a project as an executable. As well as using [Auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/) to automatically generate the necessary command. Remembering to add the cfg, rankings, and scores directories with `--add-data`
 
 
