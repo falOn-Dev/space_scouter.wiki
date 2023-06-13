@@ -1,5 +1,5 @@
 # Basic program installation and building
-_Updated as of release v1.0.0_
+_Updated as of release v1.1.0_
 
 When using this program you have two options:
 * Use the pre-built release
